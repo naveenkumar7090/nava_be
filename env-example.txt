@@ -1,0 +1,19 @@
+# Copy this to .env in the backend directory
+
+# Server Configuration
+PORT=5000
+NODE_ENV=development
+
+# Database Configuration
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=smart_vastu_astro_admin
+DB_USER=postgres
+DB_PASSWORD=""
+
+# JWT Configuration
+JWT_SECRET=your-super-secret-jwt-key-here-make-it-very-long-and-random-12345
+JWT_EXPIRE=7d
+
+# CORS Configuration
+FRONTEND_URL=http://localhost:3000

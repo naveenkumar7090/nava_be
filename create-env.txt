@@ -1,0 +1,14 @@
+Create a file named .env in the backend directory with this content:
+
+PORT=5000
+NODE_ENV=development
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=postgres
+DB_USER=postgres
+DB_PASSWORD=123
+JWT_SECRET=your-super-secret-jwt-key-here-make-it-very-long-and-random-12345
+JWT_EXPIRE=7d
+FRONTEND_URL=http://localhost:3000
+
+Copy the above lines into a new file called .env (without any extension) in the backend directory.
